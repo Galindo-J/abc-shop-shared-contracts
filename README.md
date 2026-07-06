@@ -13,4 +13,6 @@ This library has no runtime dependencies on any single service — it exists so 
 
 ## Target framework
 
-.NET 8 (`net8.0`), pinned via `global.json` / `Directory.Build.props`.
+.NET 10 (`net10.0`), pinned via `global.json` / `Directory.Build.props`.
+
+Find me before passing
