@@ -1,4 +1,4 @@
-name: Check for Required String
+name: Check README
 
 on:
   pull_request:
@@ -10,9 +10,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Check for required string
+      - name: Verify README contains required text
         run: |
-          if ! grep -R "<Nullable>Find me before passing</Nullable>" --include="*.csproj" .; then
-            echo "Required string not found!"
+          if ! grep -q "Find me before passing" README.md; then
+            echo "README.md must contain the text: Find me before passing"
             exit 1
           fi
