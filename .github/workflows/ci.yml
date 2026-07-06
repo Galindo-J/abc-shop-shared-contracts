@@ -18,7 +18,7 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Restore
-        run: dotnet restore shared-contracts.sln
+        run: dotnet restore abc-shop-shared-contracts.sln
 
       - name: Build
-        run: dotnet build shared-contracts.sln --no-restore --configuration Release
+        run: dotnet build abc-shop-shared-contracts.sln --no-restore --configuration Release
