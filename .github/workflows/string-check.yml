@@ -1,0 +1,18 @@
+name: Check for Required String
+
+on:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for required string
+        run: |
+          if ! grep -R "<Nullable>Find me before passing</Nullable>" --include="*.csproj" .; then
+            echo "Required string not found!"
+            exit 1
+          fi
